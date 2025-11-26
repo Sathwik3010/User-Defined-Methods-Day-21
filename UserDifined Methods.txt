@@ -1,0 +1,20 @@
+Recursion
+----------
+it is a programming technique where a methods calls it self to solve a problem, it is especially useful when a problem can be broken into smaller sub problems of the same type.
+
+key characteristics of recursion
+
+1. Base Case: the condition under which the recursion ends.
+2. Recursive case: the part where the methods calls itself.
+
+Syntax
+-------
+
+public static void recursiveMethod(){
+// base case
+if(someCondition){
+return;
+}
+// recursive case0
+recursiveMethod();// methods calls itself.
+}
